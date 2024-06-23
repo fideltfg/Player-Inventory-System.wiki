@@ -1,6 +1,3 @@
-# InventoryPanel Class
-
-
 Controller for the player inventory panel.
 
 
